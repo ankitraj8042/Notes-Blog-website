@@ -59,11 +59,6 @@ npm run dev
 | PUT | `/api/notes/:id` | Update note |
 | DELETE | `/api/notes/:id` | Delete note |
 
-## 🌐 Deployment
-
-- **Backend:** Deploy to Render/Railway
-- **Frontend:** Deploy to Vercel/Netlify
-
 ## 📄 License
 
 MIT
